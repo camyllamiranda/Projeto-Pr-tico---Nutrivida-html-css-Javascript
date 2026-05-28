@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NutriVida | Nutricionista</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar">
+      <a href="#inicio" class="logo">Nutri<span>Vida</span></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="tag">Nutrição com acolhimento e equilíbrio</p>
+        <h1>Transforme sua alimentação sem terrorismo nutricional</h1>
+        <p class="hero-text">
+          Atendimento nutricional personalizado para quem busca mais saúde,
+          energia e uma relação melhor com a comida.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contato" class="btn primary">Agendar consulta</a>
+          <a href="#servicos" class="btn secondary">Ver serviços</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="card-icon">🥗</div>
+        <h2>Plano alimentar personalizado</h2>
+        <p>Estratégias realistas para sua rotina, preferências e objetivos.</p>
+      </div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="section-title">
+        <p>Sobre a profissional</p>
+        <h2>Conheça a Nutricionista Regiane Silva</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="img/nutricionista.jpg" alt="nutricionista">
+        </div>
+        <div class="about-text">
+          <h3>Cuidado nutricional pensado para pessoas reais</h3>
+          <p>
+            A Nutricionista Regiane atende jovens e adultos que desejam melhorar
+            seus hábitos alimentares de forma leve, sem terrorismo nutricional.
+          </p>
+          <p>
+            O foco é criar uma rotina saudável possível de manter no dia a dia,
+            respeitando horários, preferências, orçamento e estilo de vida.
+          </p>
+          <div class="stats">
+            <div>
+              <strong>+400</strong>
+              <span>pacientes atendidos</span>
+            </div>
+            <div>
+              <strong>4 anos</strong>
+              <span>de experiência</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>individualizado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicos">
+      <div class="section-title">
+        <p>Serviços</p>
+        <h2>Como posso te ajudar?</h2>
+      </div>
+
+      <div class="cards">
+        <article class="service-card">
+          <span>🍎</span>
+          <h3>Reeducação alimentar</h3>
+          <p>Aprenda a comer melhor sem restrições exageradas.</p>
+        </article>
+        <article class="service-card">
+          <span>🏋️</span>
+          <h3>Nutrição esportiva</h3>
+          <p>Plano alimentar voltado para desempenho, energia e recuperação.</p>
+        </article>
+        <article class="service-card">
+          <span>🩺</span>
+          <h3>Saúde e bem-estar</h3>
+          <p>Controle e prevenção de doenças crônicas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section calculator">
+      <div class="calculator-box">
+        <div>
+          <h2>Descubra uma sugestão de foco nutricional</h2>
+          <p>Digite seu objetivo e receba uma mensagem personalizada.</p>
+        </div>
+
+        <form id="goalForm" class="goal-form">
+          <select id="goalSelect" required>
+            <option value="">Escolha seu objetivo</option>
+            <option value="emagrecer">Emagrecer com saúde</option>
+            <option value="massa">Ganhar massa muscular</option>
+            <option value="energia">Ter mais energia</option>
+            <option value="habitos">Melhorar hábitos alimentares</option>
+          </select>
+          <button type="submit" class="btn primary">Ver sugestão</button>
+        </form>
+
+        <p class="result" id="goalResult"></p>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="depoimentos">
+      <div class="section-title">
+        <p>Depoimentos</p>
+        <h2>O que os pacientes dizem</h2>
+      </div>
+
+      <div class="testimonial-box">
+        <button class="arrow" id="prevBtn" aria-label="Depoimento anterior">‹</button>
+        <div class="testimonial" id="testimonial">
+          <p>“Aprendi a comer melhor sem passar fome. O atendimento foi muito humano.”</p>
+          <h3>Thalita Ribeiro</h3>
+        </div>
+        <button class="arrow" id="nextBtn" aria-label="Próximo depoimento">›</button>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="section-title">
+        <p>Contato</p>
+        <h2>Agende sua consulta</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Atendimento a domicílio e online</h3>   
+          <p>📞 (11) 94017-6952</p>  
+          <p>📧 rregianesilva95@gmail.com.br</p>    
+          <p>📍 São Paulo - SP</p>  
+          <p>📸 @regiane_nutricionista</p>  
+          <p>⏰ Segunda a sexta, das 6h às 12h e das 15h às 21h</p>
+          <a href="https://wa.me/5511940176952" target="_blank" class="btn primary">
+            Falar no WhatsApp
+          </a>
+      </div>
+
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="name" placeholder="Seu nome" required />
+          <input type="email" id="email" placeholder="Seu e-mail" required />
+          <textarea id="message" placeholder="Mensagem" rows="5" required></textarea>
+          <button type="submit" class="btn primary">Enviar mensagem</button>
+          <p id="formMessage" class="form-message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 NutriVida</p>
+  </footer>
+
+  <button class="top-btn" id="topBtn" aria-label="Voltar ao topo">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
